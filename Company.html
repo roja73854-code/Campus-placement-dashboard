@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fc;
+}
+
+nav{
+background:#5B6CFF;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+.container{
+width:90%;
+margin:30px auto;
+}
+
+.card{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:12px;
+box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+button{
+padding:12px 20px;
+background:#5B6CFF;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table,th,td{
+border:1px solid #ddd;
+}
+
+th{
+background:#5B6CFF;
+color:white;
+padding:10px;
+}
+
+td{
+padding:10px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>Company Dashboard</h2>
+
+<ul>
+
+<li><a href="Home.html">Home</a></li>
+
+<li><a href="student.html">Student</a></li>
+
+<li><a href="ai.html">AI</a></li>
+
+<li><a href="admin.html">Admin</a></li>
+
+</ul>
+
+</nav>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Create Job</h2>
+
+<input type="text" placeholder="Company Name">
+
+<input type="text" placeholder="Job Role">
+
+<input type="number" placeholder="Minimum CGPA">
+
+<select>
+
+<option>Required Skill</option>
+
+<option>Python</option>
+
+<option>Java</option>
+
+<option>SQL</option>
+
+<option>Power BI</option>
+
+</select>
+
+<button>Create Job</button>
+
+</div>
+
+<div class="card">
+
+<h2>Eligible Students</h2>
+
+<table>
+
+<tr>
+
+<th>Name</th>
+
+<th>CGPA</th>
+
+<th>Skills</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>Roja Mallick</td>
+
+<td>8.92</td>
+
+<td>Python, SQL</td>
+
+<td>Eligible ✅</td>
+
+</tr>
+
+<tr>
+
+<td>Rahul Das</td>
+
+<td>8.35</td>
+
+<td>Java, SQL</td>
+
+<td>Eligible ✅</td>
+
+</tr>
+
+<tr>
+
+<td>Ananya Roy</td>
+
+<td>7.90</td>
+
+<td>Python, Power BI</td>
+
+<td>Eligible ✅</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>Interview Schedule</h2>
+
+<p><b>Date:</b> 15 August 2026</p>
+
+<p><b>Time:</b> 10:00 AM</p>
+
+<p><b>Venue:</b> Seminar Hall</p>
+
+<button>Shortlist Candidates</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
