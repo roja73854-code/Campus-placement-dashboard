@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Recommendation</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fc;
+}
+
+nav{
+background:#5B6CFF;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+.container{
+width:90%;
+margin:30px auto;
+}
+
+.card{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+.progress{
+width:100%;
+height:20px;
+background:#ddd;
+border-radius:20px;
+overflow:hidden;
+margin-top:10px;
+}
+
+.bar{
+width:92%;
+height:100%;
+background:#28a745;
+}
+
+button{
+padding:12px 20px;
+background:#5B6CFF;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+margin-top:15px;
+}
+
+ul{
+margin-left:20px;
+margin-top:10px;
+}
+
+</style>
+
+</head>
+<script>
+function downloadReport() {
+
+let report = `
+AI CAREER ADVISOR REPORT
+========================
+
+Resume Score : 92/100
+
+Placement Prediction : 92%
+Excellent chance of getting placed.
+
+Skill Gap Analysis
+- Improve DSA
+- Practice Aptitude
+- Improve Communication
+
+Recommended Companies
+- TCS
+- Infosys
+- Accenture
+- Capgemini
+- Cognizant
+
+Recommended Courses
+- Python Advanced
+- Data Structures & Algorithms
+- SQL for Placement
+- Communication Skills
+`;
+
+let blob = new Blob([report], {type:"text/plain"});
+let link = document.createElement("a");
+
+link.href = URL.createObjectURL(blob);
+link.download = "AI_Career_Report.txt";
+link.click();
+
+}
+</script>
+
+<body>
+
+<nav>
+
+<h2>AI Career Advisor</h2>
+
+<ul>
+
+<li><a href="Home.html">Home</a></li>
+
+<li><a href="student.html">Student</a></li>
+
+<li><a href="company.html">Company</a></li>
+
+<li><a href="admin.html">Admin</a></li>
+
+</ul>
+
+</nav>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Resume Score</h2>
+
+<div class="progress">
+<div class="bar"></div>
+</div>
+
+<p><b>92 / 100</b></p>
+
+</div>
+
+<div class="card">
+
+<h2>Placement Prediction</h2>
+
+<h1 style="color:green;">92%</h1>
+
+<p>Excellent chance of getting placed.</p>
+
+</div>
+
+<div class="card">
+
+<h2>Skill Gap Analysis</h2>
+
+<ul>
+
+<li>Improve DSA</li>
+
+<li>Practice Aptitude</li>
+
+<li>Improve Communication</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Recommended Companies</h2>
+
+<ul>
+
+<li>TCS</li>
+
+<li>Infosys</li>
+
+<li>Accenture</li>
+
+<li>Capgemini</li>
+
+<li>Cognizant</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Recommended Courses</h2>
+
+<ul>
+
+<li>Python Advanced</li>
+
+<li>Data Structures & Algorithms</li>
+
+<li>SQL for Placement</li>
+
+<li>Communication Skills</li>
+
+</ul>
+
+<button onclick="downloadReport()">Download AI Report</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
